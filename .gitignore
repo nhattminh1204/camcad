@@ -1,0 +1,21 @@
+# Outputs & temporary CAD backups
+outputs/*
+!outputs/.gitkeep
+*.BAK
+*.bak
+*.jw$
+【自動保存】*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Python / Node (if added later)
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.env

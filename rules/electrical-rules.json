@@ -1,0 +1,106 @@
+{
+  "version": "3.2",
+  "input_mode": "app_file_upload",
+  "app_inputs": {
+    "floorplan_jww": { "required": true, "accept": [".jww"] },
+    "customer_electrical_file": { "required": false, "accept": [".pdf"] },
+    "output_location": { "required": true, "type": "directory_or_file_path" }
+  },
+  "project": {
+    "output_filename_template": "Z【電気図】{project_code}.jww",
+    "drawing_title_template": "{floor_label}　電灯コンセント図",
+    "floor_labels": ["１階", "２階", "３階", "PH階"],
+    "ignore_sheet_no": true,
+    "always_run_at_final_step": true,
+    "check_karizu_cb_hand_notes": true,
+    "require_confirm_before_delete_tables": true,
+    "require_confirm_before_export_pdf": true,
+    "pdf_export": {
+      "placement": "same_folder_as_a3",
+      "electrical_color": "red",
+      "background_color": "bw"
+    }
+  },
+  "layers": {
+    "background_group": 15,
+    "background_layer": 15,
+    "electrical_group": 0,
+    "electrical_layer": 0,
+    "require_empty_electrical_layer": true
+  },
+  "wiring": {
+    "pen_color": 102,
+    "pen_style": 1,
+    "pen_width": 1,
+    "orthogonal_only": true,
+    "fillet_radius_mm_real": 50,
+    "sheet_scale": 50,
+    "fillet_radius_mm_paper": 1.0,
+    "preserve_symbol_internal_line_styles": true
+  },
+  "naming_defaults": {
+    "use_t_suffix": false,
+    "heights": {
+      "counter_top": "H=985",
+      "fridge": "H=2000",
+      "kitchen_power": "H=1200",
+      "outdoor_2wpe_default": "H=2000"
+    }
+  },
+  "cleanup_table_keywords": [
+    "採光",
+    "換気",
+    "排煙",
+    "必要面積(㎡)",
+    "有効面積(㎡)",
+    "有効排煙窓高さ",
+    "採光補正係数:"
+  ],
+  "libraries": {
+    "pattern_jww": "D:\\Minh Nhat\\02. Dien\\Practice\\00. Z【電気図】 Pattern.jww",
+    "reuse_legacy_blocks": true
+  },
+  "rooms": {
+    "CLO": { "action": "skip", "reason": "Confirmed: no electrical objects" },
+    "STO": { "action": "skip", "reason": "Confirmed: no electrical objects" },
+    "WIC": { "action": "defer", "reason": "Confirmed: rare, skip for now" },
+    "PAN": { "action": "defer", "reason": "Confirmed: rare, skip for now" },
+    "LAV": { "aliases": ["LAV", "TOIRE", "WC"], "lights": { "type": "downlight", "count": 1 }, "outlets": ["2E"] },
+    "PR": {
+      "fixtures": {
+        "lavabo": { "detect": "sink_shape", "outlet": "洗面" },
+        "washing_machine": { "detect": "text:WM", "outlet": "洗2E" }
+      },
+      "light_rules": {
+        "lavabo_only": 1,
+        "lavabo_and_wm": 2,
+        "type": "downlight"
+      },
+      "detach_fixtures_when_split": true
+    },
+    "K": {
+      "lights": {
+        "sink_kitchen_count": 2,
+        "cooking_area_count": 3,
+        "type": "downlight"
+      },
+      "outlets": ["ﾚﾝｼﾞﾌｰﾄﾞ", "食洗", "冷2E", "調2E", "ｶｳﾝﾀｰ上"]
+    },
+    "LD": {
+      "lights": {
+        "small_room": { "ceiling_large": 1, "downlight_around": 0 },
+        "large_room": { "ceiling_large": 2, "downlight_around": 4 }
+      },
+      "outlets": ["AC+200V", "TV+空", "2"]
+    },
+    "BR": { "similar_to": "SR", "lights": { "ceiling_large": 1 }, "outlets": ["AC", "TV", "2", "2"] },
+    "SR": { "similar_to": "BR", "lights": { "ceiling_large": 1 }, "outlets": ["AC", "TV", "2", "2"] },
+    "HALL": {
+      "outlet_2_default_floors": ["1F", "3F"],
+      "outlet_2_optional_floors": ["2F", "PH"]
+    },
+    "BALCONY": {
+      "place_outdoor_light_and_2wpe_only_if": "roof_balcony_exposed_as_roof"
+    }
+  }
+}
