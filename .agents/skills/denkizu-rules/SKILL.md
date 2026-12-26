@@ -16,7 +16,7 @@ Chỉ load skill này khi thực hiện công việc triển khai, phân tích h
 1. **Đầu vào của App (3 bước gọn nhẹ, không dò folder dự án):**
    - Tải **file mặt bằng A3 (`.jww`)** *(bắt buộc)*.
    - Tải **file đề điện khách hàng / `仮図CB` (`.pdf`)** *(tùy chọn)*.
-   - Chọn **vị trí/thư mục xuất file điện** và xác nhận mã công trình cho `PROJECT TITLE`.
+   - Vị trí/thư mục xuất file điện: **mặc định là thư mục chứa file A3** (cùng cấp với file A3; cho phép đổi thủ công), và xác nhận mã công trình cho `PROJECT TITLE`.
 2. **Chuẩn bị file (tuyệt đối không sửa `A-03...` gốc):**
    - Copy `A-03...` → `Z【電気図】<mã công trình>.jww`.
    - Đổi `PROJECT TITLE` khớp mã căn; đổi `DRAWING TITLE` từng tầng thành `<Tên tầng>　電灯コンセント図`.

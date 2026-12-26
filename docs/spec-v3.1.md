@@ -15,7 +15,7 @@
 ```mermaid
 flowchart TD
     A["1. Tải file mặt bằng A3 (.jww) — bắt buộc"] --> B["2. Tải file đề điện KH / 仮図CB (.pdf) — tùy chọn"]
-    B --> C["3. Chọn vị trí xuất file điện"]
+    B --> C["3. Vị trí xuất (mặc định: thư mục chứa file A3)"]
     C --> D["Copy A-03... → Z【電気図】<mã công trình>.jww"]
     D --> E["Đổi PROJECT TITLE & DRAWING TITLE từng tầng"]
     E --> F["Đề xuất vùng bảng tính góc (採光/換気/排煙) → Người dùng CONFIRM → Xóa"]
@@ -48,7 +48,7 @@ flowchart TD
 - ✅ **Đầu vào dạng App 3 bước (không dò thư mục phức tạp):**
   1. Tải **file mặt bằng A3 (`.jww`)** *(bắt buộc)*.
   2. Tải **file đề điện khách hàng / `仮図CB` (`.pdf`)** *(tùy chọn)*.
-  3. Chọn **vị trí/thư mục xuất file điện**.
+  3. Chọn **vị trí/thư mục xuất file điện** — **mặc định là thư mục chứa file A3** (cùng cấp `A-03...`, cho phép đổi thủ công).
 - ✅ **Bảo toàn file gốc:** Tuyệt đối **không chỉnh sửa `A-03...`**. Copy thành `Z【電気図】<mã công trình>.jww` rồi mới dọn dẹp bên trong file điện.
   - Lưu ý kiểm tra kỹ mã căn vì 1 series khu đất thường có 2–3+ căn (`1号棟`, `2号棟`...).
 - ✅ **`PROJECT TITLE`:** Phải trùng đúng tên công trình người thực hiện nhận (có thể có số thứ tự căn ở cuối).

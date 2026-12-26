@@ -15,7 +15,7 @@
 6. **Luồng App đơn giản (không dò thư mục phức tạp):**
    - Input 1 (bắt buộc): file mặt bằng A3 (`.jww`).
    - Input 2 (tùy chọn): file đề điện khách hàng / `仮図CB` (`.pdf`). Có file & có yêu cầu → ưu tiên theo KH (cân chỉnh độ hợp lý); không tải / không có yêu cầu → theo quy tắc chuẩn.
-   - Input 3: chọn thư mục/vị trí xuất file điện.
+   - Input 3: vị trí xuất file điện — **mặc định là thư mục chứa file A3** (cùng cấp với file A3; cho phép người dùng đổi thủ công nếu muốn).
 7. **Tên & tiêu đề:** `PROJECT TITLE` trùng mã công trình nhận (lưu ý series 2–3+ căn). `DRAWING TITLE` từng tầng: `<Tên tầng>　電灯コンセント図` (`１階`, `２階`, `３階`, `PH階`). Không cần bận tâm `SHEET NO`.
 8. **Nguyên tắc nghiệp vụ:** Không tự bịa quy tắc điện. Điểm chưa rõ phải hỏi người dùng xác nhận và cập nhật `docs/decisions-log.md`.
 

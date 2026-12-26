@@ -4,7 +4,12 @@
   "app_inputs": {
     "floorplan_jww": { "required": true, "accept": [".jww"] },
     "customer_electrical_file": { "required": false, "accept": [".pdf"] },
-    "output_location": { "required": true, "type": "directory_or_file_path" }
+    "output_location": {
+      "required": false,
+      "type": "directory_or_file_path",
+      "default": "same_folder_as_a3",
+      "allow_override": true
+    }
   },
   "project": {
     "output_filename_template": "Z【電気図】{project_code}.jww",
