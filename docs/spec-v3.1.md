@@ -1,5 +1,7 @@
 # Đặc tả Nghiệp vụ: Hệ thống Tự động hóa Triển khai Bản vẽ Điện Nhà ở Nhật Bản (`電気図`)
 
+> **Cập nhật 2026-12-28:** các quyết định từ D15 trong `decisions-log.md` thay thế nội dung cũ nếu khác nhau.
+
 > **Phiên bản:** v3.2 — **ĐÃ CHỐT** (cập nhật mô hình App 3 input đơn giản theo D13).
 > **Cơ sở dữ liệu khảo sát:** Xác nhận trực tiếp từ anh/chị + phân tích nhị phân **25 file `.jww`/`.BAK`** tại `D:\Minh Nhat\02. Dien\Practice` (gồm `00. Z【電気図】 Pattern.jww` và 20 bản vẽ điện hoàn thiện) + 2 file PDF mẫu của `下鶴間02093③`.
 >

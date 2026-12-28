@@ -18,3 +18,12 @@
 | **D12** | 2026-12-26 | **`K`:** 2 bóng bếp + 3 bóng nấu. **`LD`:** nhỏ 1 bóng lớn, lớn 2 bóng lớn + 4 xung quanh. **`HALL`:** ổ `2` ở T1, T3 (có khi PH; T2 linh hoạt). **`BALCONY`:** chỉ đặt `外`/`2WPE` cho **roof balcony** lộ thiên. | Xác nhận ở lượt chốt cuối v3.0. |
 | **D13** | 2026-12-26 | **Đổi sang mô hình App 3 input đơn giản:** *(1)* Tải file mặt bằng A3 (`.jww`, bắt buộc); *(2)* Tải file đề điện KH / `仮図CB` (`.pdf`, tùy chọn); *(3)* Chọn vị trí xuất file điện. | Bỏ bước tự dò cây thư mục `02 申請データ`/`03 CB` rườm rà — người dùng chọn thẳng file cho nhanh. |
 | **D14** | 2026-12-26 | **Mặc định nơi xuất file điện** là **thư mục chứa file A3** (cùng cấp `A-03...`), cho phép đổi thủ công nếu muốn. | Giảm thao tác chọn lại folder; đồng bộ với nơi xuất PDF cuối. |
+| **D15** | 2026-12-28 | Công tắc không đặt ở trụ; `LAV`/`PR` ngoài phòng phía `HALL`; `BR`/`SR` trong phòng; ngoại lệ phải ghi lý do. | |
+| **D16** | 2026-12-28 | Nửa sọc của ổ cắm/thiết bị quay về tường; ổ `2` trong bộ sát tường. | |
+| **D17** | 2026-12-28 | Cầu thang: tầng dưới có công tắc 2 chiều và mũi tên lên; tầng trên có đèn chiếu xuống và công tắc; ghi `NFへ`. | |
+| **D18** | 2026-12-28 | Dây không men theo tường (trừ dây cầu thang). | |
+| **D19** | 2026-12-28 | Ổ mặt quầy bếp là `2`, không phải `2E`. Downlight có/không chấm là một loại. | |
+| **D20** | 2026-12-28 | `LAV` dưới `STA`: đèn gắn tường thay downlight. | |
+| **D21** | 2026-12-28 | `LD`: 1 đèn, không đủ thì 2, đặt tại trọng tâm. PS: 4 downlight quanh đèn xa bếp; LS: không. Thay phần `LD` của D12. | |
+| **D22** | 2026-12-28 | Bếp nhà LS: lối nấu ăn 1 đèn móc treo. `R` = điều khiển nước nóng, `BR` = điều khiển phòng tắm. | |
+| **D23** | 2026-12-28 | App cho tích chọn 1-n phòng để làm điện; viết bằng C#. | |

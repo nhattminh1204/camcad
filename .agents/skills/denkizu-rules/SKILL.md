@@ -29,12 +29,15 @@ Chỉ load skill này khi thực hiện công việc triển khai, phân tích h
    - **Không ghi đè `PenStyle` của nét bên trong ký hiệu/block đối tượng.**
 4. **Đi dây trên `G0L0`:**
    - Chỉ vẽ đường dây bằng **`PenStyle = 1`**, **`PenColor = 102`**, **`PenWidth = 1`**.
-   - Đi dây trực giao (ngang/dọc), bo tròn góc nối bằng cung **`R = 50` mm** (`1.0 mm @ 1/50`).
+   - Đi dây trực giao (ngang/dọc), không men theo tường (trừ dây cầu thang), bo tròn góc nối bằng cung **`R = 50` mm** (`1.0 mm @ 1/50`).
 5. **Bàn giao:**
    - Thông báo các điểm cần người dùng tự kiểm tra trong Jw_cad (đặc biệt `LD` lớn/nhỏ, `roof balcony`, `HALL` tầng 2, yêu cầu KH từ `仮図CB`).
    - **Chỉ xuất PDF sau khi người dùng CONFIRM** (điện đỏ, nền đen trắng, cùng cấp `A-03...`).
 
 ## Tham chiếu chi tiết
+- **Quy tắc bố trí đầy đủ (đọc trước khi đặt thiết bị):** `references/quy-tac-bo-tri.md`
+- Hình ký hiệu chuẩn: `assets/`
+- Kế hoạch triển khai: `docs/PLAN.md`
 - Đặc tả đầy đủ: `docs/spec-v3.1.md`
 - Nhật ký quyết định: `docs/decisions-log.md`
 - Định dạng JWW v700: `docs/jww-v700-format.md`

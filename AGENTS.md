@@ -25,17 +25,23 @@
 - **`LAV` / `TOIRE` / `WC`:** 1 đèn downlight + 1 `2E`.
 - **`PR`:** Lavabo nhận diện bằng **hình bồn** (`洗面`), máy giặt bằng chữ **`WM`** (`洗2E`). Chỉ lavabo → **1 đèn**; cả lavabo + máy giặt → **2 đèn**. Nếu nhà nhỏ tách ra 2 chỗ/tầng khác nhau → thiết bị đi theo từng vật thể.
 - **`K` (bếp):** Mặc định **2 bóng ở bếp + 3 bóng khu vực nấu**; ổ cắm đi theo từng thiết bị (`ﾚﾝｼﾞﾌｰﾄﾞ`, `食洗`, `冷2E H=2000`, `調2E H=1200`, `ｶｳﾝﾀｰ上 H=985`).
-- **`LD`:** Phòng nhỏ → **1 bóng lớn** (`R=1.5`); phòng lớn → **2 bóng lớn + 4 downlight xung quanh**.
+- **`LD`:** Nhỏ → 1 đèn móc treo; 1 đèn không đủ → chia 2 phần, 2 đèn. Nhà PS: 4 downlight quanh đèn xa bếp; nhà LS: không.
 - **`BR` / `SR`:** Tương tự nhau (1 đèn trần `R=1.5`, 1 `AC`, 1 `TV`, ~2 ổ `2`).
 - **`HALL`:** Ổ `2` thường đặt ở **T1, T3** (đôi khi PH; T2 linh hoạt).
 - **`BALCONY`:** Chỉ đặt đèn `外` / ổ `2WPE` khi là **roof balcony** (lộ thiên, vai trò mái).
 - **Hậu tố `T` (`2ET`, `洗2ET`…):** Mặc định **không `T`** theo `Pattern.jww`.
 - **Nguồn ký hiệu:** `00. Z【電気図】 Pattern.jww` **+ các block người đi trước để lại**.
 
+- **Công tắc:** không đặt ở trụ; `LAV`/`PR` ưu tiên ngoài phòng phía `HALL`; `BR`/`SR` trong phòng.
+- **Ổ cắm/thiết bị:** nửa sọc quay về phía tường.
+- **`LAV` dưới cầu thang:** đèn gắn tường thay downlight.
+
 ## 3. Chỉ mục tài liệu (đọc theo nhu cầu)
 
 | Khi nào cần đọc | File |
 |---|---|
+| Quy tắc bố trí chi tiết từng phòng | `.agents/skills/denkizu-rules/references/quy-tac-bo-tri.md` |
+| Kế hoạch và giai đoạn đang làm | `docs/PLAN.md` |
 | Xem toàn bộ đặc tả nghiệp vụ v3.1 | `docs/spec-v3.1.md` |
 | Kiểm tra quyết định đã chốt (tránh hỏi lại) | `docs/decisions-log.md` |
 | Tra danh mục block, preset `Pattern.jww`, thuộc tính `G0L0` | `docs/library-catalog.md` |
